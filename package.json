@@ -1,0 +1,50 @@
+{
+	"name": "pi-posthog",
+	"version": "0.1.0",
+	"description": "PostHog LLM analytics for the pi coding agent — streams $ai_trace / $ai_generation / $ai_span events from every agent run into PostHog AI observability.",
+	"type": "module",
+	"license": "MIT",
+	"author": "Fernando Gomes",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/fercgomes/pi-posthog.git"
+	},
+	"homepage": "https://github.com/fercgomes/pi-posthog#readme",
+	"bugs": {
+		"url": "https://github.com/fercgomes/pi-posthog/issues"
+	},
+	"engines": {
+		"node": ">=22.19.0"
+	},
+	"keywords": [
+		"pi-package",
+		"pi",
+		"posthog",
+		"llm-analytics",
+		"llm-observability",
+		"ai-observability"
+	],
+	"pi": {
+		"extensions": ["./extensions"]
+	},
+	"files": [
+		"extensions",
+		"README.md",
+		"LICENSE"
+	],
+	"scripts": {
+		"typecheck": "tsc --noEmit",
+		"test": "node test/simulate.ts",
+		"prepublishOnly": "npm run typecheck && npm test"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-ai": "*",
+		"@earendil-works/pi-coding-agent": "*"
+	},
+	"devDependencies": {
+		"@earendil-works/pi-ai": "^0.80.3",
+		"@earendil-works/pi-coding-agent": "^0.80.3",
+		"@types/node": "^24.0.0",
+		"typescript": "^5.7.0"
+	}
+}
