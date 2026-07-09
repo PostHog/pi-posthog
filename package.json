@@ -7,11 +7,11 @@
 	"author": "Fernando Gomes",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/fercgomes/pi-posthog.git"
+		"url": "git+https://github.com/posthog/pi-posthog.git"
 	},
-	"homepage": "https://github.com/fercgomes/pi-posthog#readme",
+	"homepage": "https://github.com/posthog/pi-posthog#readme",
 	"bugs": {
-		"url": "https://github.com/fercgomes/pi-posthog/issues"
+		"url": "https://github.com/posthog/pi-posthog/issues"
 	},
 	"engines": {
 		"node": ">=22.19.0"
